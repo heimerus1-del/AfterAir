@@ -24,7 +24,7 @@ export function LogoMark({ className }: { className?: string }) {
 export function Logo({ className, tone = "dark" }: { className?: string; tone?: "dark" | "light" }) {
   return (
     <span className={cn("inline-flex items-center gap-2.5", className)}>
-      <LogoMark className={tone === "light" ? "rounded-[9px] ring-1 ring-navy-line" : undefined} />
+      <LogoMark className={tone === "light" ? "rounded-[9px] ring-1 ring-navy-line" : ""} />
       <span
         className={cn(
           "font-display text-xl font-medium tracking-tight",

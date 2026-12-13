@@ -435,6 +435,141 @@ The project is motivated by the need to make occupational exposure documentation
 
 ---
 
+
+---
+
+## Scientific Evidence and Research References
+
+AfterAir is informed by published occupational health research, international clinical guidelines and historical agricultural health coverage.
+
+### 1. Scientific Evidence Supporting the Problem
+
+A 2021 systematic review of occupational hypersensitivity pneumonitis examined 327 articles and identified:
+
+- 125 occupational sources of exposure.
+- 158 different antigens or haptens.
+- 14 categories of occupational activity.
+
+The researchers identified incomplete occupational exposure histories as a potential cause of disease misclassification.
+
+These findings support the importance of systematically documenting occupational exposures and communicating relevant information to healthcare professionals.
+
+**Reference:**
+
+Kongsupon, N., Walters, G. I., & Sadhra, S. S. (2021). Occupational causes of hypersensitivity pneumonitis: a systematic review and compendium. Occupational Medicine, 71(6–7), 255–259.
+
+- DOI: https://doi.org/10.1093/occmed/kqab082
+- Full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC8486273/
+
+### 2. The Occupational Exposure Documentation Gap
+
+An official American Thoracic Society workshop report identified limitations in existing exposure assessment methods and highlighted the need for standardized, validated questionnaires appropriate for different geographical and occupational settings.
+
+The report emphasizes comprehensive exposure histories as an important component of clinical evaluation.
+
+AfterAir addresses the worker-facing documentation component of this challenge through structured assessments, longitudinal journals and clinical handover reports.
+
+**Reference:**
+
+Johannson, K. A., et al. (2020). Exposure Assessment Tools for Hypersensitivity Pneumonitis: An Official American Thoracic Society Workshop Report. Annals of the American Thoracic Society, 17(12), 1501–1509.
+
+- DOI: https://doi.org/10.1513/AnnalsATS.202008-942ST
+- Full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC7706597/
+
+### 3. International Clinical Guidelines
+
+International clinical guidelines developed by the American Thoracic Society, Japanese Respiratory Society and Latin American Thoracic Association emphasize the importance of collecting comprehensive exposure histories when evaluating suspected hypersensitivity pneumonitis.
+
+The guidelines recognize the potential usefulness of structured questionnaires while emphasizing the need for further validation.
+
+This supports AfterAir's documentation-oriented approach without establishing its questionnaire as a clinically validated diagnostic instrument.
+
+**Reference:**
+
+Raghu, G., et al. (2020). Diagnosis of Hypersensitivity Pneumonitis in Adults: An Official ATS/JRS/ALAT Clinical Practice Guideline. American Journal of Respiratory and Critical Care Medicine, 202(3), e36–e69.
+
+- DOI: https://doi.org/10.1164/rccm.202005-2032ST
+- Full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC7397797/
+
+---
+
+## Historical Coverage and Hackathon Theme
+
+### After the Headlines
+
+On April 25, 2018, the Farmers and Consumers Market Bulletin published an article titled "Mercer Medical Moment: Farmer's Lung," discussing agricultural respiratory hazards associated with exposure to mould-contaminated hay, straw and grain.
+
+Subsequent scientific research continued to identify challenges in occupational exposure assessment and documentation.
+
+AfterAir addresses this enduring problem by helping agricultural workers preserve exposure and symptom histories beyond individual incidents and periods of public attention.
+
+**Historical Reference:**
+
+King, J. W. (2018). Mercer Medical Moment: Farmer's Lung. Farmers and Consumers Market Bulletin, April 25, 2018, p. 6.
+
+- Original publication: https://www.forms.agr.georgia.gov/MBADS/pdf/2018/042518-Market-Bulletin.pdf#page=6
+- Digital archive: https://dlg.usg.edu/record/dlg_ggpd_i-ga-ba400-b-pp1-bf2-b105-s9-belec-p-btext
+
+---
+
+## Why AfterAir Matters
+
+Agricultural respiratory exposures are not limited to isolated incidents. Workers may encounter potential respiratory hazards repeatedly throughout their working lives.
+
+AfterAir focuses on preserving information that may otherwise be difficult to reconstruct retrospectively.
+
+Its intended contributions include:
+
+- Accessible occupational exposure documentation.
+- Continuous symptom and exposure tracking.
+- Greater awareness of respiratory hazards.
+- Structured communication with healthcare professionals.
+- Free access without mandatory account registration.
+- Practical prevention education.
+
+The project's contribution is integrating these capabilities into a single worker-oriented application.
+
+---
+
+## Research-to-Feature Mapping
+
+| Scientific or Practical Challenge | AfterAir Feature |
+|---|---|
+| Incomplete occupational exposure histories | Structured exposure assessment |
+| Difficulty recalling historical exposures | Longitudinal exposure journal |
+| Difficulty documenting symptom patterns | Symptom tracking |
+| Limited occupational hazard awareness | Prevention education |
+| Fragmented information during clinical conversations | Clinical handover report |
+| Need for transparent scientific information | Evidence Centre |
+
+---
+
+## Scientific Integrity and Limitations
+
+The cited research establishes the importance of occupational respiratory hazards and comprehensive exposure assessment.
+
+It does not constitute clinical validation of AfterAir.
+
+AfterAir does not claim to:
+
+- Diagnose hypersensitivity pneumonitis or other respiratory diseases.
+- Calculate clinically validated disease probabilities.
+- Prescribe medical treatment.
+- Prevent pulmonary fibrosis.
+- Reduce mortality or disease incidence.
+- Replace professional medical evaluation.
+
+The historical publication demonstrates earlier public coverage of agricultural respiratory hazards. A quantitative analysis of declining media attention has not been performed.
+
+Existing occupational health tools and educational resources address related challenges. AfterAir's originality lies in its integrated implementation rather than a claim of exclusive worldwide novelty.
+
+Future clinical, usability and security evaluations would be necessary before establishing measurable real-world effectiveness.
+
+---
+
+**Evidence-informed. Worker-centered. Transparent by design.**
+
+
 ## Project Information
 
 **Project:** AfterAir

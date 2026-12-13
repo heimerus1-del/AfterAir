@@ -42,3 +42,32 @@ export function rankGuidance(items: GuidanceItem[], active: ConstraintTag[]): Ra
     .sort((a, b) => order[a.r.fit] - order[b.r.fit] || b.r.matched.length - a.r.matched.length || a.index - b.index)
     .map(({ r }) => r);
 }
+
+const ASSESSMENT_SOURCE_MAP: Record<string, string> = {
+  poultry: "poultry",
+  pigeons: "other_birds",
+  pet_birds: "other_birds",
+  cattle: "livestock",
+  pigs: "livestock",
+  horses: "livestock",
+  sheep_goats: "livestock",
+  hay_straw: "hay_straw",
+  grain: "grain",
+  silage: "silage",
+  compost: "compost",
+  feed: "feed",
+  mould: "mould",
+  wood: "other_dust",
+};
+
+/** Exposure sources the worker has reported anywhere, as journal option ids. */
+export function reportedSources(answers: Answers, journalExposures: string[]): string[] {
+  const ids = new Set(journalExposures);
+  for (const key of ["animal_contact", "organic_sources"]) {
+    for (const value of selected(answers, key)) {
+      const mapped = ASSESSMENT_SOURCE_MAP[value];
+      if (mapped) ids.add(mapped);
+    }
+  }
+  return [...ids];
+}

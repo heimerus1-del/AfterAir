@@ -10,7 +10,6 @@ import {
   ShieldCheck,
   X,
 } from "lucide-react";
-import heroImage from "@/assets/barn-air.jpg.asset.json";
 import { Logo } from "@/components/layout/Logo";
 import { Button } from "@/components/ui/button";
 import { actions } from "@/services/app-store";
@@ -31,7 +30,7 @@ export const Route = createFileRoute("/")({
           "Record dust, mould and bird exposures and reported symptoms, and take a clear handover report to a healthcare professional.",
       },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: Landing,
@@ -160,23 +159,27 @@ function Landing() {
                   Explore Demo
                 </Button>
               </div>
-              <p className="mt-5 flex items-center gap-2 text-sm text-sidebar-foreground/60">
+              {/* <p className="mt-5 flex items-center gap-2 text-sm text-sidebar-foreground/60">
                 <HardDrive className="size-4 shrink-0" aria-hidden="true" />
                 Free. No account. Your records stay in this browser.
-              </p>
+              </p> */}
             </div>
-            <figure className="relative mx-auto w-full max-w-md lg:max-w-none">
-              <img
-                src={heroImage.url}
-                alt="A farm worker forks loose hay inside a barn while dust hangs in shafts of sunlight"
-                width={1152}
-                height={1440}
-                fetchPriority="high"
-                className="aspect-[4/5] w-full rounded-2xl object-cover ring-1 ring-navy-line"
-              />
-              <figcaption className="absolute inset-x-4 bottom-4 rounded-lg bg-navy-deep/85 px-4 py-3 text-sm text-sidebar-foreground/85 backdrop-blur-sm">
-                Dust from stored hay is only visible when the light catches it. Illustrative image.
-              </figcaption>
+            <figure className="mx-auto w-full max-w-md rounded-2xl border border-navy-line bg-[#102337] p-6 sm:p-8 lg:max-w-none">
+              <p className="eyebrow text-teal">From exposure to evidence</p>
+              <svg viewBox="0 0 320 220" className="mx-auto my-6 w-full" role="img" aria-label="Conceptual illustration of lungs surrounded by airborne particles">
+                {[45, 70, 95].map((r) => <circle key={r} cx="160" cy="105" r={r} fill="none" stroke="#315064" strokeDasharray="4 6" />)}
+                <path d="M150 28 V84 L120 112 M170 28 V84 L200 112" fill="none" stroke="#59bdbb" strokeWidth="5" strokeLinecap="round" />
+                <path d="M140 60 C112 42 78 92 70 137 C62 180 112 184 137 158 Q150 140 148 105 Z M180 60 C208 42 242 92 250 137 C258 180 208 184 183 158 Q170 140 172 105 Z" fill="#153d49" stroke="#59bdbb" strokeWidth="2" />
+                {[[48,65],[270,70],[45,155],[275,150],[98,110],[120,140],[205,100],[222,145],[160,190]].map(([x,y],i) => <circle key={i} cx={x} cy={y} r="3" fill="#e5b455" />)}
+              </svg>
+              <h2 className="text-3xl leading-tight text-amber">Invisible exposure. Visible evidence.</h2>
+              <p className="mt-3 text-sm leading-relaxed text-sidebar-foreground/80">Turn everyday work exposures and reported symptoms into a record you can share with a healthcare professional.</p>
+              <div className="mt-6 grid grid-cols-3 gap-2 border-t border-navy-line pt-5 text-center text-sm">
+                <div className="flex flex-col items-center gap-2"><ClipboardList className="size-6 text-teal" aria-hidden="true" />Assess</div>
+                <div className="flex flex-col items-center gap-2"><NotebookPen className="size-6 text-teal" aria-hidden="true" />Track</div>
+                <div className="flex flex-col items-center gap-2"><FileText className="size-6 text-teal" aria-hidden="true" />Report</div>
+              </div>
+              <figcaption className="mt-5 text-xs text-sidebar-foreground/60">Conceptual illustration, not a clinical finding.</figcaption>
             </figure>
           </div>
         </section>

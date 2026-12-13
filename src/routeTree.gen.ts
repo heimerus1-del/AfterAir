@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AssessmentRouteImport } from './routes/assessment'
 import { Route as DashboardRouteImport } from './routes/dashboard'
 import { Route as EvidenceRouteImport } from './routes/evidence'
+import { Route as Index1RouteImport } from './routes/index1'
 import { Route as JournalRouteImport } from './routes/journal'
 import { Route as PreventionRouteImport } from './routes/prevention'
 import { Route as ReportRouteImport } from './routes/report'
@@ -37,6 +38,11 @@ const EvidenceRoute = EvidenceRouteImport.update({
   path: '/evidence',
   getParentRoute: () => rootRouteImport,
 } as any)
+const Index1Route = Index1RouteImport.update({
+  id: '/index1',
+  path: '/index1',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const JournalRoute = JournalRouteImport.update({
   id: '/journal',
   path: '/journal',
@@ -58,6 +64,7 @@ export interface FileRoutesByFullPath {
   '/assessment': typeof AssessmentRoute
   '/dashboard': typeof DashboardRoute
   '/evidence': typeof EvidenceRoute
+  '/index1': typeof Index1Route
   '/journal': typeof JournalRoute
   '/prevention': typeof PreventionRoute
   '/report': typeof ReportRoute
@@ -67,6 +74,7 @@ export interface FileRoutesByTo {
   '/assessment': typeof AssessmentRoute
   '/dashboard': typeof DashboardRoute
   '/evidence': typeof EvidenceRoute
+  '/index1': typeof Index1Route
   '/journal': typeof JournalRoute
   '/prevention': typeof PreventionRoute
   '/report': typeof ReportRoute
@@ -77,6 +85,7 @@ export interface FileRoutesById {
   '/assessment': typeof AssessmentRoute
   '/dashboard': typeof DashboardRoute
   '/evidence': typeof EvidenceRoute
+  '/index1': typeof Index1Route
   '/journal': typeof JournalRoute
   '/prevention': typeof PreventionRoute
   '/report': typeof ReportRoute
@@ -88,6 +97,7 @@ export interface FileRouteTypes {
     | '/assessment'
     | '/dashboard'
     | '/evidence'
+    | '/index1'
     | '/journal'
     | '/prevention'
     | '/report'
@@ -97,6 +107,7 @@ export interface FileRouteTypes {
     | '/assessment'
     | '/dashboard'
     | '/evidence'
+    | '/index1'
     | '/journal'
     | '/prevention'
     | '/report'
@@ -106,6 +117,7 @@ export interface FileRouteTypes {
     | '/assessment'
     | '/dashboard'
     | '/evidence'
+    | '/index1'
     | '/journal'
     | '/prevention'
     | '/report'
@@ -116,6 +128,7 @@ export interface RootRouteChildren {
   AssessmentRoute: typeof AssessmentRoute
   DashboardRoute: typeof DashboardRoute
   EvidenceRoute: typeof EvidenceRoute
+  Index1Route: typeof Index1Route
   JournalRoute: typeof JournalRoute
   PreventionRoute: typeof PreventionRoute
   ReportRoute: typeof ReportRoute
@@ -151,6 +164,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EvidenceRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/index1': {
+      id: '/index1'
+      path: '/index1'
+      fullPath: '/index1'
+      preLoaderRoute: typeof Index1RouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/journal': {
       id: '/journal'
       path: '/journal'
@@ -180,6 +200,7 @@ const rootRouteChildren: RootRouteChildren = {
   AssessmentRoute: AssessmentRoute,
   DashboardRoute: DashboardRoute,
   EvidenceRoute: EvidenceRoute,
+  Index1Route: Index1Route,
   JournalRoute: JournalRoute,
   PreventionRoute: PreventionRoute,
   ReportRoute: ReportRoute,
